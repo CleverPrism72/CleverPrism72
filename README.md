@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hello there, I'm CleverPrism72 🧩
 
-<!--
-**CleverPrism72/CleverPrism72** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA engineer · Writing more Haskell
 
-Here are some ideas to get you started:
+> Hello there! DevOps engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** Python & Flask, Go, OCaml, Go & Docker, Python & PyTorch
+
+### Who am I
+
+- 📍 Based in Timisoara
+- 🌱 Learning Polish and Japanese
+- 💬 Ask me about Linux
+
+### These days
+
+- 🧪 Exploring automation
+- 🔨 Building a weekend experiment
+- 📍 Around Timisoara
+
+### Interests
+
+- type systems
+- Linux
+
+### Languages
+
+- Speaks Ukrainian, Japanese & a bit of Finnish
+
+### Away from the keyboard
+
+- Never far from dogs
+- Usually outside when the weather cooperates
+
+_Cheers!_
